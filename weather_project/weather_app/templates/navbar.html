@@ -1,0 +1,9 @@
+<nav class="navbar">
+    <div class="logo">🌦 Weather App</div>
+
+    <form method="POST" class="nav-search">
+        {% csrf_token %}
+        <input type="text" name="city" placeholder="Search city" required>
+        <button type="submit">Search</button>
+    </form>
+</nav>
